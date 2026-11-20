@@ -129,6 +129,7 @@
 | [0069-sqrtx](https://github.com/kartikbhadane15/LEETCODE/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/kartikbhadane15/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kartikbhadane15/LEETCODE/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0168-excel-sheet-column-title](https://github.com/kartikbhadane15/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/kartikbhadane15/LEETCODE/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/kartikbhadane15/LEETCODE/tree/master/0204-count-primes) |
 | [0227-basic-calculator-ii](https://github.com/kartikbhadane15/LEETCODE/tree/master/0227-basic-calculator-ii) |
@@ -325,6 +326,7 @@
 | [0067-add-binary](https://github.com/kartikbhadane15/LEETCODE/tree/master/0067-add-binary) |
 | [0079-word-search](https://github.com/kartikbhadane15/LEETCODE/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/kartikbhadane15/LEETCODE/tree/master/0125-valid-palindrome) |
+| [0168-excel-sheet-column-title](https://github.com/kartikbhadane15/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0205-isomorphic-strings](https://github.com/kartikbhadane15/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0227-basic-calculator-ii](https://github.com/kartikbhadane15/LEETCODE/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/kartikbhadane15/LEETCODE/tree/master/0242-valid-anagram) |
