@@ -3,15 +3,15 @@ class Solution {
         int maxWater = 0;
         int leftHeight = 0;
         int rightHeight = height.length - 1;
-        
-        while(leftHeight < rightHeight) {
+
+        while (leftHeight < rightHeight) {
             int ht = Math.min(height[leftHeight], height[rightHeight]);
             int width = rightHeight - leftHeight;
             int currWater = ht * width;
 
-            maxWater = Math.max(currWater , maxWater);
+            maxWater = Math.max(currWater, maxWater);
 
-            if(height[leftHeight] < height[rightHeight]) {
+            if (height[leftHeight] < height[rightHeight]) {
                 leftHeight++;
             } else {
                 rightHeight--;
