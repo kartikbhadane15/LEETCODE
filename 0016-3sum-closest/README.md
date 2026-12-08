@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/3sum-closest/?envType=problem-list-v2&envId=two-pointers">16. 3Sum Closest</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code> and an integer <code>target</code>.</p>
+<h2><a href="https://leetcode.com/problems/3sum-closest">16. 3Sum Closest</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code> of length <code>n</code> and an integer <code>target</code>.</p>
 
 <p>Find three integers at <strong>distinct indices</strong> in <code>nums</code> such that the sum is <strong>closest</strong> to <code>target</code>.</p>
 
