@@ -52,6 +52,7 @@
 | [0414-third-maximum-number](https://github.com/kartikbhadane15/LEETCODE/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kartikbhadane15/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0500-keyboard-row](https://github.com/kartikbhadane15/LEETCODE/tree/master/0500-keyboard-row) |
+| [0525-contiguous-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/0525-contiguous-array) |
 | [0561-array-partition](https://github.com/kartikbhadane15/LEETCODE/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kartikbhadane15/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/kartikbhadane15/LEETCODE/tree/master/0682-baseball-game) |
@@ -113,6 +114,7 @@
 | [0389-find-the-difference](https://github.com/kartikbhadane15/LEETCODE/tree/master/0389-find-the-difference) |
 | [0391-perfect-rectangle](https://github.com/kartikbhadane15/LEETCODE/tree/master/0391-perfect-rectangle) |
 | [0500-keyboard-row](https://github.com/kartikbhadane15/LEETCODE/tree/master/0500-keyboard-row) |
+| [0525-contiguous-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/0525-contiguous-array) |
 | [0771-jewels-and-stones](https://github.com/kartikbhadane15/LEETCODE/tree/master/0771-jewels-and-stones) |
 | [1122-relative-sort-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/1122-relative-sort-array) |
 | [1512-number-of-good-pairs](https://github.com/kartikbhadane15/LEETCODE/tree/master/1512-number-of-good-pairs) |
@@ -291,6 +293,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/kartikbhadane15/LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/kartikbhadane15/LEETCODE/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/kartikbhadane15/LEETCODE/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/kartikbhadane15/LEETCODE/tree/master/1732-find-the-highest-altitude) |
