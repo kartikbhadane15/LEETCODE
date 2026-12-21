@@ -56,6 +56,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/kartikbhadane15/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/kartikbhadane15/LEETCODE/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kartikbhadane15/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/kartikbhadane15/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/kartikbhadane15/LEETCODE/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/kartikbhadane15/LEETCODE/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/kartikbhadane15/LEETCODE/tree/master/0832-flipping-an-image) |
@@ -454,6 +455,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kartikbhadane15/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/kartikbhadane15/LEETCODE/tree/master/0219-contains-duplicate-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/kartikbhadane15/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/kartikbhadane15/LEETCODE/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Number Theory
 |  |
