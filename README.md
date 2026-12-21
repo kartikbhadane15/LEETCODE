@@ -62,6 +62,7 @@
 | [0724-find-pivot-index](https://github.com/kartikbhadane15/LEETCODE/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/kartikbhadane15/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/kartikbhadane15/LEETCODE/tree/master/0867-transpose-matrix) |
+| [0918-maximum-sum-circular-subarray](https://github.com/kartikbhadane15/LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kartikbhadane15/LEETCODE/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/kartikbhadane15/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
@@ -262,6 +263,7 @@
 | [0152-maximum-product-subarray](https://github.com/kartikbhadane15/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0403-frog-jump](https://github.com/kartikbhadane15/LEETCODE/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/kartikbhadane15/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0918-maximum-sum-circular-subarray](https://github.com/kartikbhadane15/LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
 | [3665-twisted-mirror-path-count](https://github.com/kartikbhadane15/LEETCODE/tree/master/3665-twisted-mirror-path-count) |
 ## Stack
 |  |
@@ -404,6 +406,7 @@
 | [0190-reverse-bits](https://github.com/kartikbhadane15/LEETCODE/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/kartikbhadane15/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/kartikbhadane15/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0918-maximum-sum-circular-subarray](https://github.com/kartikbhadane15/LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -628,4 +631,12 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/kartikbhadane15/LEETCODE/tree/master/0303-range-sum-query-immutable) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/kartikbhadane15/LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/kartikbhadane15/LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
